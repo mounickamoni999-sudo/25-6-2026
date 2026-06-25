@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fb;
+}
+
+.content {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.content h1 {
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+.content p {
+  color: #555;
+  font-size: 18px;
+}
+
+.home-card {
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.home-card h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.home-card h2 {
+  color: #2563eb;
+  margin-top: 20px;
+}
+
+.home-card ul {
+  margin-top: 15px;
+  padding-left: 25px;
+}
+
+.home-card li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.content-card {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.content-card h1 {
+  color: #1e293b;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.content-card p,
+.content-card li {
+  line-height: 1.8;
+  color: #444;
+}
+
+.content-card ul {
+  padding-left: 20px;
+}
+
+.welcome-banner {
+  background-color: #eff6ff;
+  color: #2563eb;
+  border-left: 5px solid #2563eb;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.job-list {
+  margin: 20px 0;
+  padding-left: 25px;
+}
+
+.job-list li {
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.career-heading {
+  background-color: #f8fafc;
+  color: #1e293b;
+  border-left: 5px solid #2563eb;
+  padding: 12px 18px;
+  margin: 20px 0;
+  border-radius: 6px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.job-list {
+  margin: 20px 0;
+  padding-left: 25px;
+}
+
+.job-list li {
+  margin-bottom: 12px;
+  color: #334155;
+  line-height: 1.6;
+}
